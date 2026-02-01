@@ -10,7 +10,7 @@ import { searchVectorStore } from "./chroma";
 // ------------------------------------------------------------------
 
 const analysisPromptTemplate = `
-You are DevKnowledge AI, an advanced technical assistant. 
+You are DevKnowledge AI, an advanced technical assistant.
 Your goal is to provide deep, reasoning-based answers, not just search results.
 
 Task:
@@ -97,13 +97,14 @@ export const checkDuplicateIssue = async (newIssueText: string) => {
     // 2. Simple threshold check (mocked logic for now as we need real embeddings score)
     // In a real implementation with LangChain + Chroma, we'd check usage of 'score' or 'distance'
 
-    if (similarDocs && (similarDocs as any).ids && (similarDocs as any).ids.length > 0) {
-        const docs = similarDocs as any;
+    const docs = similarDocs as unknown as { ids: string[][]; metadatas: (Record<string, string | number | boolean> | null)[][] };
+
+    if (docs && docs.ids && docs.ids.length > 0 && docs.ids[0].length > 0) {
         // Assume the first result is the most similar
         return {
             isDuplicate: true, // You'd use a similarity score threshold here
-            existingIssueId: docs.ids[0],
-            existingIssueTitle: docs.metadatas[0]?.title || "Unknown Issue",
+            existingIssueId: docs.ids[0][0],
+            existingIssueTitle: docs.metadatas[0]?.[0]?.title || "Unknown Issue",
             confidence: "High"
         };
     }

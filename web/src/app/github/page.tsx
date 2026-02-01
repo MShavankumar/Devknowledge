@@ -65,7 +65,7 @@ export default function GitHubPage() {
                                 <div className="h-8 w-8 rounded-full bg-blue-600/20 text-blue-400 flex items-center justify-center flex-shrink-0 text-sm font-bold">3</div>
                                 <div>
                                     <h3 className="text-white font-medium">Search & Chat</h3>
-                                    <p className="text-zinc-400 text-sm">Ask questions like "Who worked on the authentication logic?" or "Summarize my open PRs".</p>
+                                    <p className="text-zinc-400 text-sm">Ask questions like &quot;Who worked on the authentication logic?&quot; or &quot;Summarize my open PRs&quot;.</p>
                                 </div>
                             </div>
                         </div>

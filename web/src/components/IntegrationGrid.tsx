@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, MessageSquare, FileText, Database, CheckCircle2, Circle, Plus, AlertCircle, Loader2 } from "lucide-react";
+import { Github, MessageSquare, FileText, Database, CheckCircle2, Plus, Loader2 } from "lucide-react";
 import { useIntegrations } from "@/context/IntegrationContext";
 import { useState } from "react";
 

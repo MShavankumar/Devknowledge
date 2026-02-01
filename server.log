@@ -1,0 +1,26 @@
+
+> web@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+✓ Ready in 1203ms
+○ Compiling / ...
+Supabase credentials missing. Please check your .env.local file. Database functionality will be limited.
+ GET / 200 in 7.4s (compile: 6.7s, render: 682ms)
+ GET / 200 in 125ms (compile: 8ms, render: 116ms)
+ GET /ai-chat 200 in 1326ms (compile: 1193ms, render: 133ms)
+ GET / 200 in 35ms (compile: 6ms, render: 30ms)
+Supabase credentials missing. Please check your .env.local file. Database functionality will be limited.
+ GET / 200 in 245ms (compile: 68ms, render: 177ms)
+Supabase credentials missing. Please check your .env.local file. Database functionality will be limited.
+ GET /ai-chat 200 in 283ms (compile: 62ms, render: 221ms)
+ GET /github 200 in 871ms (compile: 788ms, render: 83ms)
