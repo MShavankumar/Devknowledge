@@ -14,11 +14,11 @@ export default function AIChatPage() {
                 <div className="grid grid-cols-2 gap-4 max-w-2xl">
                     <div className="p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-blue-500/50 cursor-pointer transition-colors group">
                         <h3 className="font-medium text-zinc-200 group-hover:text-blue-400">Catch up on PRs</h3>
-                        <p className="text-sm text-zinc-500 mt-1">"Summarize open PRs assigned to me"</p>
+                        <p className="text-sm text-zinc-500 mt-1">&quot;Summarize open PRs assigned to me&quot;</p>
                     </div>
                     <div className="p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-purple-500/50 cursor-pointer transition-colors group">
                         <h3 className="font-medium text-zinc-200 group-hover:text-purple-400">Debug Issue</h3>
-                        <p className="text-sm text-zinc-500 mt-1">"Find context for error code 500 in logs"</p>
+                        <p className="text-sm text-zinc-500 mt-1">&quot;Find context for error code 500 in logs&quot;</p>
                     </div>
                 </div>
             </div>

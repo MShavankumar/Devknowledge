@@ -18,13 +18,13 @@ export default function AppLayout({
 
     const isAuthPage = pathname === "/login" || pathname === "/signup";
     const isLandingPage = pathname === "/";
-    const isDashboard = pathname.startsWith("/dashboard") || 
-                       pathname === "/sources" || 
-                       pathname === "/ai-chat" || 
-                       pathname === "/github" || 
-                       pathname === "/jira" || 
-                       pathname === "/confluence" || 
-                       pathname === "/slack" || 
+    const isDashboard = pathname.startsWith("/dashboard") ||
+                       pathname === "/sources" ||
+                       pathname === "/ai-chat" ||
+                       pathname === "/github" ||
+                       pathname === "/jira" ||
+                       pathname === "/confluence" ||
+                       pathname === "/slack" ||
                        pathname === "/settings";
 
     useEffect(() => {

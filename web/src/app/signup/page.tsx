@@ -2,10 +2,9 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowRight, Github, Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { motion } from "framer-motion";
 import { useAuth } from "@/context/AuthContext";
-import { useRouter } from "next/navigation";
 
 export default function SignupPage() {
     const [loading, setLoading] = useState(false);
@@ -17,7 +16,6 @@ export default function SignupPage() {
     const [success, setSuccess] = useState(false);
 
     const { signUp } = useAuth();
-    const router = useRouter();
 
     const handleSignup = async (e: React.FormEvent) => {
         e.preventDefault();

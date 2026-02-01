@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, Github, Database, MessageSquare, Zap, Shield, Search, Sparkles, Code, Layout, Layers } from "lucide-react";
+import { ArrowRight, Github, MessageSquare, Zap, Shield, Search, Sparkles, Code, Layout, Layers } from "lucide-react";
 
 export default function LandingPage() {
   return (
